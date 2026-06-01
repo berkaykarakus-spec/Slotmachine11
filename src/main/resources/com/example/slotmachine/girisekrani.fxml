@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.paint.*?>
+<?import javafx.scene.text.*?>
+
+<Pane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="580.0" prefWidth="800.0" style="-fx-background-color: #2c1d11; -fx-border-color: #b8860b; -fx-border-width: 3;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.slotmachine.giriscontroller">
+   <children>
+      <Label layoutX="41.0" layoutY="273.0" text="User Name:">
+         <font>
+            <Font name="Arial Bold" size="20.0" />
+         </font>
+         <textFill>
+            <LinearGradient endX="1.0" endY="0.5592417061611374" startX="0.3033175355450237" startY="0.41706161137440756">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color red="0.5394737124443054" green="0.49930453300476074" blue="0.05744395777583122" />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="1.0" green="1.0" blue="1.0" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </textFill>
+      </Label>
+      <TextField fx:id="nameTextField" layoutX="152.0" layoutY="272.0" style="-fx-background-color: #e6dfd3;">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </TextField>
+      <Label layoutX="41.0" layoutY="336.0" text="Initial Balance">
+         <font>
+            <Font name="System Bold" size="20.0" />
+         </font>
+         <textFill>
+            <LinearGradient endX="1.0" endY="0.5592417061611374" startX="0.3033175355450237" startY="0.41706161137440756">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color red="0.5394737124443054" green="0.49930453300476074" blue="0.05744395777583122" />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="1.0" green="1.0" blue="1.0" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </textFill>
+      </Label>
+      <Slider fx:id="balanceSlider" blockIncrement="20.0" layoutX="37.0" layoutY="377.0" majorTickUnit="500.0" max="10000.0" minorTickCount="0" showTickLabels="true" snapToTicks="true" style="-fx-control-inner-background-: #3e2723; -fx-background-color: #3e2723; -fx-border-color: #5d4037; -fx-accent: #ffd700; -fx-track-color: #5d4037;" value="10.0" />
+      <Label fx:id="sliderValueLabel" layoutX="184.0" layoutY="376.0" text="10$">
+         <textFill>
+            <LinearGradient endX="1.0" startX="0.5545023696682464" startY="0.8767772511848342">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color green="1.0" />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="0.05921052768826485" green="0.1315789520740509" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </textFill>
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <Button fx:id="loginButton" layoutX="278.0" layoutY="460.0" mnemonicParsing="false" onAction="#handleLogin" prefHeight="50.0" prefWidth="173.0" style="-fx-background-color: #b8860b;" text="START">
+         <font>
+            <Font name="Arial Bold" size="20.0" />
+         </font>
+         <textFill>
+            <LinearGradient endX="0.3886255924170616" startX="0.46919431279620855" startY="0.4360189573459716">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color red="0.9342105388641357" green="0.9170544743537903" blue="0.4195297360420227" />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </textFill>
+      </Button>
+      <Label fx:id="errorLabel" layoutX="180.0" layoutY="526.0" prefHeight="31.0" prefWidth="431.0" textFill="RED">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="41.0" layoutY="299.0" prefHeight="30.0" prefWidth="105.0" text="Password">
+         <font>
+            <Font name="Arial Bold" size="20.0" />
+         </font>
+         <textFill>
+            <LinearGradient endX="1.0" endY="1.0">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color red="0.5" green="0.4333333373069763" />
+                     </color>
+                  </Stop>
+                  <Stop offset="0.007662835249042145">
+                     <color>
+                        <Color red="0.5" green="0.4333333373069763" />
+                     </color>
+                  </Stop>
+                  <Stop offset="0.9312714776632302">
+                     <color>
+                        <Color red="1.0" green="1.0" blue="1.0" />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="1.0" green="1.0" blue="1.0" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </textFill></Label>
+      <PasswordField fx:id="passwordField" layoutX="151.0" layoutY="305.0" prefHeight="23.0" prefWidth="173.0" style="-fx-background-color: #e6dfd3;" />
+   </children>
+</Pane>
