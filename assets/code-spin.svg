@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 456" width="820" height="456">
+  <rect width="820" height="456" rx="14" fill="#1a1612" stroke="#5c4318" stroke-width="1.5"/>
+  <!-- Titlebar -->
+  <rect width="820" height="42" rx="14" fill="#14100d"/>
+  <rect y="28" width="820" height="14" fill="#14100d"/>
+  <circle cx="24" cy="21" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="21" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="21" r="6" fill="#27c93f"/>
+  <text x="410" y="26" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#ffd700">HelloController.java — Spin Animation &amp; Payouts</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" xml:space="preserve">
+    <text x="20" y="72" fill="#786b59">42</text>
+    <text x="52" y="72"><tspan fill="#c084fc">private void</tspan> <tspan fill="#fbbf24">handleSpin</tspan><tspan fill="#e7e5e4">() {</tspan></text>
+
+    <text x="20" y="96" fill="#786b59">44</text>
+    <text x="76" y="96"><tspan fill="#c084fc">if</tspan> <tspan fill="#e7e5e4">(</tspan><tspan fill="#c084fc">this</tspan><tspan fill="#e7e5e4">.balance &lt; </tspan><tspan fill="#fb923c">100</tspan><tspan fill="#e7e5e4">) </tspan><tspan fill="#c084fc">return</tspan><tspan fill="#e7e5e4">;  </tspan><tspan fill="#786b59">// $100 per spin</tspan></text>
+
+    <text x="20" y="120" fill="#786b59">49</text>
+    <text x="76" y="120"><tspan fill="#c084fc">this</tspan><tspan fill="#e7e5e4">.balance -= </tspan><tspan fill="#fb923c">100</tspan><tspan fill="#e7e5e4">;</tspan></text>
+
+    <text x="20" y="144" fill="#786b59">55</text>
+    <text x="76" y="144"><tspan fill="#e7e5e4">slotLeverImage.</tspan><tspan fill="#fbbf24">setImage</tspan><tspan fill="#e7e5e4">(</tspan><tspan fill="#c084fc">new</tspan><tspan fill="#e7e5e4"> Image(... </tspan><tspan fill="#86efac">&quot;images/kolas.png&quot;</tspan><tspan fill="#e7e5e4">));</tspan></text>
+
+    <text x="20" y="172" fill="#786b59">57</text>
+    <text x="76" y="172"><tspan fill="#e7e5e4">Timeline timeline = </tspan><tspan fill="#c084fc">new</tspan><tspan fill="#e7e5e4"> Timeline(</tspan><tspan fill="#c084fc">new</tspan><tspan fill="#e7e5e4"> KeyFrame(Duration.</tspan><tspan fill="#fbbf24">millis</tspan><tspan fill="#e7e5e4">(</tspan><tspan fill="#fb923c">75</tspan><tspan fill="#e7e5e4">), e -&gt; {</tspan></text>
+
+    <text x="20" y="196" fill="#786b59">63</text>
+    <text x="104" y="196"><tspan fill="#e7e5e4">slot1.</tspan><tspan fill="#fbbf24">setImage</tspan><tspan fill="#e7e5e4">(randomSymbol());</tspan></text>
+
+    <text x="20" y="220" fill="#786b59">64</text>
+    <text x="104" y="220"><tspan fill="#e7e5e4">slot2.</tspan><tspan fill="#fbbf24">setImage</tspan><tspan fill="#e7e5e4">(randomSymbol());</tspan></text>
+
+    <text x="20" y="244" fill="#786b59">65</text>
+    <text x="104" y="244"><tspan fill="#e7e5e4">slot3.</tspan><tspan fill="#fbbf24">setImage</tspan><tspan fill="#e7e5e4">(randomSymbol());</tspan></text>
+
+    <text x="20" y="268" fill="#786b59">67</text>
+    <text x="76" y="268"><tspan fill="#e7e5e4">}));</tspan></text>
+
+    <text x="20" y="292" fill="#786b59">68</text>
+    <text x="76" y="292"><tspan fill="#e7e5e4">timeline.</tspan><tspan fill="#fbbf24">setCycleCount</tspan><tspan fill="#e7e5e4">(</tspan><tspan fill="#fb923c">15</tspan><tspan fill="#e7e5e4">);  </tspan><tspan fill="#786b59">// ~1.1s reel spin</tspan></text>
+
+    <text x="20" y="316" fill="#786b59">76</text>
+    <text x="76" y="316"><tspan fill="#c084fc">if</tspan><tspan fill="#e7e5e4"> (res1 == res2 &amp;&amp; res2 == res3) {</tspan></text>
+
+    <text x="20" y="340" fill="#786b59">77</text>
+    <text x="104" y="340"><tspan fill="#c084fc">if</tspan><tspan fill="#e7e5e4"> (res1 == </tspan><tspan fill="#fb923c">0</tspan><tspan fill="#e7e5e4">)      </tspan><tspan fill="#c084fc">this</tspan><tspan fill="#e7e5e4">.balance += </tspan><tspan fill="#fb923c">2000</tspan><tspan fill="#e7e5e4">;  </tspan><tspan fill="#86efac">// 3x 777 JACKPOT!</tspan></text>
+
+    <text x="20" y="364" fill="#786b59">81</text>
+    <text x="104" y="364"><tspan fill="#c084fc">else if</tspan><tspan fill="#e7e5e4"> (res1 == </tspan><tspan fill="#fb923c">4</tspan><tspan fill="#e7e5e4">) </tspan><tspan fill="#c084fc">this</tspan><tspan fill="#e7e5e4">.balance += </tspan><tspan fill="#fb923c">1000</tspan><tspan fill="#e7e5e4">;  </tspan><tspan fill="#86efac">// 3x Diamond</tspan></text>
+
+    <text x="20" y="388" fill="#786b59">85</text>
+    <text x="104" y="388"><tspan fill="#c084fc">else</tspan><tspan fill="#e7e5e4">                </tspan><tspan fill="#c084fc">this</tspan><tspan fill="#e7e5e4">.balance += </tspan><tspan fill="#fb923c">500</tspan><tspan fill="#e7e5e4">;   </tspan><tspan fill="#86efac">// 3x Any Fruit</tspan></text>
+
+    <text x="20" y="412" fill="#786b59">90</text>
+    <text x="76" y="412"><tspan fill="#e7e5e4">} </tspan><tspan fill="#c084fc">else if</tspan><tspan fill="#e7e5e4"> (doubleSeven || doubleDiamond) </tspan><tspan fill="#c084fc">this</tspan><tspan fill="#e7e5e4">.balance += </tspan><tspan fill="#fb923c">250</tspan><tspan fill="#e7e5e4">;</tspan></text>
+
+    <text x="20" y="436" fill="#786b59">113</text>
+    <text x="76" y="436"><tspan fill="#e7e5e4">timeline.</tspan><tspan fill="#fbbf24">play</tspan><tspan fill="#e7e5e4">();</tspan></text>
+  </g>
+</svg>
