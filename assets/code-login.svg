@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 354" width="820" height="354">
+  <rect width="820" height="354" rx="14" fill="#1a1612" stroke="#5c4318" stroke-width="1.5"/>
+  <!-- Titlebar -->
+  <rect width="820" height="42" rx="14" fill="#14100d"/>
+  <rect y="28" width="820" height="14" fill="#14100d"/>
+  <circle cx="24" cy="21" r="6" fill="#ff5f56"/>
+  <circle cx="44" cy="21" r="6" fill="#ffbd2e"/>
+  <circle cx="64" cy="21" r="6" fill="#27c93f"/>
+  <text x="410" y="26" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#ffd700">giriscontroller.java — Player Login &amp; Balance Ledger</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" xml:space="preserve">
+    <text x="20" y="72" fill="#786b59">23</text>
+    <text x="52" y="72"><tspan fill="#c084fc">public static</tspan><tspan fill="#e7e5e4"> HashMap&lt;String, Integer&gt; moneyDefteri = </tspan><tspan fill="#c084fc">new</tspan><tspan fill="#e7e5e4"> HashMap&lt;&gt;();</tspan></text>
+
+    <text x="20" y="96" fill="#786b59">24</text>
+    <text x="52" y="96"><tspan fill="#c084fc">public static</tspan><tspan fill="#e7e5e4"> HashMap&lt;String, String&gt;  passwordDefteri = </tspan><tspan fill="#c084fc">new</tspan><tspan fill="#e7e5e4"> HashMap&lt;&gt;();</tspan></text>
+
+    <text x="20" y="128" fill="#786b59">50</text>
+    <text x="52" y="128"><tspan fill="#c084fc">if</tspan><tspan fill="#e7e5e4"> (moneyDefteri.</tspan><tspan fill="#fbbf24">containsKey</tspan><tspan fill="#e7e5e4">(name)) {</tspan></text>
+
+    <text x="20" y="152" fill="#786b59">51</text>
+    <text x="80" y="152"><tspan fill="#e7e5e4">String accuratePass = passwordDefteri.</tspan><tspan fill="#fbbf24">get</tspan><tspan fill="#e7e5e4">(name);</tspan></text>
+
+    <text x="20" y="176" fill="#786b59">53</text>
+    <text x="80" y="176"><tspan fill="#c084fc">if</tspan><tspan fill="#e7e5e4"> (!accuratePass.</tspan><tspan fill="#fbbf24">equals</tspan><tspan fill="#e7e5e4">(passwordFieldText)) </tspan><tspan fill="#c084fc">return</tspan><tspan fill="#e7e5e4">;</tspan></text>
+
+    <text x="20" y="200" fill="#786b59">57</text>
+    <text x="80" y="200"><tspan fill="#e7e5e4">gonderilecekBakiye = moneyDefteri.</tspan><tspan fill="#fbbf24">get</tspan><tspan fill="#e7e5e4">(name);</tspan></text>
+
+    <text x="20" y="224" fill="#786b59">59</text>
+    <text x="52" y="224"><tspan fill="#e7e5e4">} </tspan><tspan fill="#c084fc">else</tspan><tspan fill="#e7e5e4"> {</tspan></text>
+
+    <text x="20" y="248" fill="#786b59">60</text>
+    <text x="80" y="248"><tspan fill="#e7e5e4">gonderilecekBakiye = (</tspan><tspan fill="#7dcfff">int</tspan><tspan fill="#e7e5e4">) balanceSlider.</tspan><tspan fill="#fbbf24">getValue</tspan><tspan fill="#e7e5e4">();</tspan></text>
+
+    <text x="20" y="272" fill="#786b59">61</text>
+    <text x="80" y="272"><tspan fill="#e7e5e4">moneyDefteri.</tspan><tspan fill="#fbbf24">put</tspan><tspan fill="#e7e5e4">(name, gonderilecekBakiye);</tspan></text>
+
+    <text x="20" y="296" fill="#786b59">62</text>
+    <text x="80" y="296"><tspan fill="#e7e5e4">passwordDefteri.</tspan><tspan fill="#fbbf24">put</tspan><tspan fill="#e7e5e4">(name, passwordFieldText);</tspan></text>
+
+    <text x="20" y="320" fill="#786b59">69</text>
+    <text x="52" y="320"><tspan fill="#e7e5e4">mainController.</tspan><tspan fill="#fbbf24">setPlayerData</tspan><tspan fill="#e7e5e4">(name, gonderilecekBakiye);</tspan></text>
+  </g>
+</svg>
